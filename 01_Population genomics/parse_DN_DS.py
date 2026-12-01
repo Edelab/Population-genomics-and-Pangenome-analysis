@@ -9,9 +9,9 @@ groups = sys.argv[2] # List of Group
 
 
 #constant
-OUTPUT_folder = "08_dnds"
-INFILE_FOLDER = "07_Pnps/Cluster"
-FASTA_FOLDER = "Clean_fasta/"
+OUTPUT_folder = "DNDS"
+INFILE_FOLDER = "Cluster"
+FASTA_FOLDER = "CDS"
 OUTPUT_FILE = "_DNDS.txt"
 
 # Functions
