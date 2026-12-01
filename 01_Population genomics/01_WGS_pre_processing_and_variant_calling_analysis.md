@@ -110,6 +110,7 @@ bcftools index $out
 echo "done"
 ```
 7.3. Filter vcf file based on coverage, genotype quality and allelic ratio of coverage
+The required median file can be obtained with the compute_median.py script
 
 ```bash
 
