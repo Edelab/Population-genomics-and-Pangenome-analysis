@@ -60,6 +60,8 @@ done
 ```
 
 6. Then we estimate DNDS
+
+```bash
 echo -e "1\n2\n3" >group_list
 ls Cluster_$i/CDS/*.fst.clean.fst.clean.fst | sed "@.*/@@" >seqlist_dnds
 mkdir DNDS
