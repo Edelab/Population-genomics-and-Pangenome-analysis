@@ -1,4 +1,4 @@
-## Population structure and genomics analysis of collected P. brassicae isolates from different regions/countries including provinces
+## Population structure and genomics analysis of collected _P. brassicae_ isolates from different regions/countries including provinces
 
 1. Population structure analysis and LD pruning pipeline
 
