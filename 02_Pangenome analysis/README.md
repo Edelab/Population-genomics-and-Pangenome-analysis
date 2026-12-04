@@ -26,12 +26,21 @@ assembly to effector and transmembrane protein prediction.
 The main tools used across this pipeline are listed below. Full installation 
 notes are in the relevant guide for each tool.
 
-- Hifiasm, Canu
-- NCBI FCS-GX 
-- RepeatModeler2, RepeatMasker, EarlGrey
-- BRAKER3 
-- Minigraph-Cactus
+- NanoQC v1 
+- chopper v0.6.0
+- Minimap2 v2.1
+- Hifiasm v0.25.0 and v0.19.8, Canu v2
+- NCBI FCS-GX
+- Hapo-G v1.2
+- QUAST v2.5.0
+- Compleasm v0.2.5
+- D-Genies v1.5.0
+- RepeatModeler2, RepeatMasker, EarlGrey v6.0
+- BRAKER3 v3.0.7
+- Minigraph-Cactus v2.9.9
+- Bandage-NG
+- BEDTools v2.31.1
 - OrthoFinder
 - MAFFT, IQ-TREE2
 - SignalP 6.0
-- DeepTMHMM
+- DeepTMHMM (BioLib wrapper, GPU mode)
