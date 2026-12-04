@@ -44,3 +44,5 @@ notes are in the relevant guide for each tool.
 - MAFFT, IQ-TREE2
 - SignalP 6.0
 - DeepTMHMM (BioLib wrapper, GPU mode)
+- JCVI/MCscan with LAST v1651
+- AlphaFold2
